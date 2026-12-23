@@ -36,7 +36,8 @@ export default function Contact() {
         setStatus("Message envoyé avec succès.");
         form.reset();
       } else {
-        setStatus("Erreur lors de l’envoi du message.");
+        const body = await response.json().catch(() => null);
+        setStatus(body?.error ?? "Erreur lors de l’envoi du message.");
       }
     } catch {
       setStatus("Erreur réseau. Veuillez réessayer.");
@@ -65,8 +66,8 @@ export default function Contact() {
           </h2>
 
           <p className="mt-4 max-w-xl text-gray-600">
-            Disponible pour des opportunités en développement web, support
-            technique cloud, projets freelance ou collaborations numériques.
+            Disponible pour des opportunités en développement web et mobile,
+            des projets freelance ou des collaborations numériques.
           </p>
 
           <div className="mt-10 space-y-4">
@@ -77,9 +78,12 @@ export default function Contact() {
               </div>
               <div>
                 <p className="text-sm font-semibold text-gray-900">Email</p>
-                <p className="text-sm text-gray-600">
+                <a
+                  href="mailto:mahamadoutandjigora03@gmail.com"
+                  className="break-all text-sm text-gray-600 hover:text-emerald-700"
+                >
                   mahamadoutandjigora03@gmail.com
-                </p>
+                </a>
               </div>
             </div>
 
@@ -89,7 +93,12 @@ export default function Contact() {
               </div>
               <div>
                 <p className="text-sm font-semibold text-gray-900">Téléphone</p>
-                <p className="text-sm text-gray-600">438 887-0332</p>
+                <a
+                  href="tel:+14388870332"
+                  className="text-sm text-gray-600 hover:text-emerald-700"
+                >
+                  438 887-0332
+                </a>
               </div>
             </div>
 

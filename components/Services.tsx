@@ -1,4 +1,4 @@
-import { Globe, Code, Wrench, Cloud } from "lucide-react";
+import { Globe, Code, Smartphone, Cloud } from "lucide-react";
 
 const services = [
   {
@@ -10,8 +10,8 @@ const services = [
     icon: Code,
   },
   {
-    title: "Support technique",
-    icon: Wrench,
+    title: "Applications mobiles",
+    icon: Smartphone,
   },
   {
     title: "Cloud & déploiement",
@@ -30,7 +30,7 @@ export default function Services() {
             Des solutions adaptées à vos besoins
           </h2>
           <p className="mt-2 text-emerald-100 text-sm">
-            Développement, support et déploiement de solutions numériques modernes
+            Sites, applications web et mobiles, API et déploiement
           </p>
         </div>
 

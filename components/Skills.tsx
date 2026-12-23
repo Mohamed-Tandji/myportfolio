@@ -1,25 +1,35 @@
-import { Code2, Server, Database, Cloud } from "lucide-react";
+import { Code2, Server, Database, Cloud, Brain, ClipboardList } from "lucide-react";
 
 const skills = [
   {
-    title: "Frontend",
+    title: "Frontend & mobile",
     icon: Code2,
-    items: ["React.js", "Next.js", "JavaScript", "TypeScript", "Tailwind CSS"],
+    items: ["JavaScript / TypeScript", "React", "Next.js", "React Native", "HTML, CSS, Tailwind CSS"],
   },
   {
-    title: "Backend",
+    title: "Backend & API",
     icon: Server,
-    items: ["Node.js", "Express.js", "Python", "C#", ".NET / ASP.NET"],
+    items: ["Node.js / Express", "Python (FastAPI, Django)", "C#", "Laravel", "API REST & authentification"],
   },
   {
-    title: "Bases de données",
+    title: "Données",
     icon: Database,
-    items: ["PostgreSQL", "MongoDB", "MySQL", "SQL Server", "SQLite"],
+    items: ["PostgreSQL", "MySQL", "MongoDB", "Prisma"],
   },
   {
-    title: "Cloud & outils",
+    title: "DevOps & déploiement",
     icon: Cloud,
-    items: ["AWS", "Azure", "Git / GitHub", "Netlify", "Vercel"],
+    items: ["Git / GitHub", "Docker", "VPS OVHcloud", "Netlify / Vercel", "Notions d’Azure"],
+  },
+  {
+    title: "IA & vision",
+    icon: Brain,
+    items: ["OpenCV", "scikit-learn / NumPy", "face_recognition / dlib", "API OpenAI"],
+  },
+  {
+    title: "Gestion & méthodes",
+    icon: ClipboardList,
+    items: ["Agile / Scrum", "Débogage et tests", "Documentation", "Coordination d’équipe et formation"],
   },
 ];
 
@@ -33,16 +43,16 @@ export default function Skills() {
           </p>
 
           <h2 className="mt-3 text-3xl font-bold text-gray-900 md:text-4xl">
-            Stack technique principale
+            Stack technique et savoir-faire
           </h2>
 
           <p className="mt-4 text-gray-600">
-            Les technologies que j’utilise pour concevoir, développer et
-            déployer des solutions numériques modernes.
+            Les technologies et méthodes que j’utilise pour concevoir,
+            développer et déployer des solutions numériques.
           </p>
         </div>
 
-        <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {skills.map((skill) => {
             const Icon = skill.icon;
 
